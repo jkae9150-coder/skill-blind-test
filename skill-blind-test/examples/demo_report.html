@@ -1,0 +1,20 @@
+﻿<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>예시 스킬 블라인드 테스트 결과</title><style>
+:root{--bg:#fafaf8;--fg:#1f2328;--mut:#6b6f76;--line:#e3e3df;--a:#9aa3ad;--b:#3b6fd4;--good:#1a7f37;--bad:#c2410c;--mid:#9a6700}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e8e8e6;--mut:#9da3ab;--line:#30343a;--a:#6b7480;--b:#6d9cff;--good:#4ac26b;--bad:#ff8a5c;--mid:#e3b341}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,"Malgun Gothic",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px}h1{font-size:22px;margin:0 0 4px}.sub{color:var(--mut);margin:0 0 20px}
+.verdict{font-size:20px;margin:0 0 18px}table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid var(--line);padding:10px 6px;text-align:left;vertical-align:middle}
+th{color:var(--mut);font-weight:600;font-size:13px}.bar{height:9px;border-radius:5px;margin:3px 0 0}.bar.a{background:var(--a)}.bar.b{background:var(--b)}
+td span{font-size:12px;color:var(--mut)}.good{color:var(--good)}.bad{color:var(--bad)}.mid{color:var(--mid)}.legend{font-size:13px;color:var(--mut);margin:14px 0 0}
+.legend i{display:inline-block;width:12px;height:9px;border-radius:3px;margin:0 4px 0 10px}
+</style></head><body><main>
+<h1>예시 스킬 블라인드 테스트 결과</h1><p class="sub">스킬 블라인드 테스트 · 업무 3개 · 반복 최대 1회</p>
+<p class="verdict">종합 판정: <b class="mid">조건부</b> (예비: 반복 1회) · 스킬 때문에 더 든 토큰 평균 +8,381</p>
+<table><thead><tr><th>업무</th><th>토큰 (회색 A 스킬 없음 / 파랑 B 스킬 있음)</th><th>차이(B-A)</th><th>품질 A/B (25점)</th><th>판정</th></tr></thead><tbody>
+<tr><td>문구 다듬기(가벼운 업무)</td><td><div class='bar a' style='width:85.4%'></div><span>62,916</span><div class='bar b' style='width:97.9%'></div><span>72,170</span></td><td>+9,254</td><td>23.0 / 22.0</td><td><b class='mid'>조건부 (토큰은 반복 필요)</b></td></tr>
+<tr><td>현장 운영 개선(핵심 업무)</td><td><div class='bar a' style='width:90.5%'></div><span>66,669</span><div class='bar b' style='width:100%'></div><span>73,707</span></td><td>+7,038</td><td>20.0 / 21.0</td><td><b class='mid'>조건부 (토큰은 반복 필요)</b></td></tr>
+<tr><td>엑셀 수식(경계 업무)</td><td><div class='bar a' style='width:86.2%'></div><span>63,533</span><div class='bar b' style='width:98.2%'></div><span>72,383</span></td><td>+8,850</td><td>23.0 / 20.0</td><td><b class='bad'>안 깔기</b></td></tr>
+</tbody></table>
+<p class="legend"><i style="background:var(--a)"></i>A 스킬 없음 <i style="background:var(--b)"></i>B 스킬 있음 · 품질은 블라인드 채점 · 토큰에는 업무와 무관한 기본 사용량이 들어 있어 차이(B-A)로 판정함</p>
+</main></body></html>
